@@ -1,0 +1,15 @@
+<Context>
+    <Resource
+            name="jdbc/bookstoreDS"
+            auth="Container"
+            type="javax.sql.DataSource"
+            maxTotal="20"
+            maxIdle="10"
+            minIdle="5"
+            initialSize="5"
+            username="root"
+            password="P@ssw0rd"
+            driverClassName="com.mysql.cj.jdbc.Driver"
+            url="jdbc:mysql://localhost:3306/bookstore?useUnicode=true&amp;characterEncoding=UTF-8&amp;useSSL=false&amp;serverTimezone=UTC"
+    />
+</Context>
