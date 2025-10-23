@@ -1,8 +1,8 @@
 package com.example.bookstore;
 
-import com.example.bookstore.Util.DataSourceUtil;
-import com.example.bookstore.service.UserService;
-import com.example.bookstore.serviceImpl.UserServiceImpl;
+import Util.DataSourceUtil;
+import service.UserService;
+import serviceImpl.UserServiceImpl;
 import jakarta.servlet.ServletConfig;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;

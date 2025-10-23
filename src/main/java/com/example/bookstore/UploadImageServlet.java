@@ -1,6 +1,6 @@
 package com.example.bookstore;
 
-import com.example.bookstore.Util.AppConfig;
+import Util.AppConfig;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.MultipartConfig;
 import jakarta.servlet.annotation.WebServlet;

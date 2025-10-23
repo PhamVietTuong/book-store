@@ -1,10 +1,9 @@
 package com.example.bookstore;
 
 import model.Book;
-import com.example.bookstore.Util.DataSourceUtil;
-import com.example.bookstore.repositoryImpl.BookRepositoryImpl;
-import com.example.bookstore.service.BookService;
-import com.example.bookstore.serviceImpl.BookServiceImpl;
+import Util.DataSourceUtil;
+import service.BookService;
+import serviceImpl.BookServiceImpl;
 import jakarta.servlet.ServletConfig;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;

@@ -1,27 +1,21 @@
 package com.example.bookstore;
 
-import com.example.bookstore.Util.DataSourceUtil;
-import com.example.bookstore.Util.RequestUtil;
-import com.example.bookstore.service.CategoryService;
-import com.example.bookstore.serviceImpl.CategoryServiceImpl;
-import jakarta.servlet.http.HttpSession;
-import model.Book;
-import com.example.bookstore.service.BookService;
-import com.example.bookstore.serviceImpl.BookServiceImpl;
+import Util.DataSourceUtil;
+import Util.RequestUtil;
+import service.BookService;
+import serviceImpl.BookServiceImpl;
 import jakarta.servlet.ServletConfig;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
-import model.Category;
 import model.DTO.BookRowViewModel;
 import model.DTO.Page;
 import model.DTO.PagingSearchDTO;
 
 import javax.sql.DataSource;
 import java.io.IOException;
-import java.util.List;
 
 @WebServlet("/book-list")
 public class BookListServlet extends HttpServlet {

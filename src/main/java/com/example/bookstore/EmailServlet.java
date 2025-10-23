@@ -1,7 +1,7 @@
 package com.example.bookstore;
 
-import com.example.bookstore.service.EmailService;
-import com.example.bookstore.serviceImpl.SmtpEmailService;
+import service.EmailService;
+import serviceImpl.SmtpEmailService;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.MultipartConfig;
 import jakarta.servlet.annotation.WebServlet;

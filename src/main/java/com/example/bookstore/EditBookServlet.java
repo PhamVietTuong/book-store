@@ -1,15 +1,14 @@
 package com.example.bookstore;
 
-import com.example.bookstore.Util.DataSourceUtil;
-import com.example.bookstore.Util.FileUploadUtil;
-import com.example.bookstore.service.CategoryService;
-import com.example.bookstore.serviceImpl.CategoryServiceImpl;
+import Util.DataSourceUtil;
+import Util.FileUploadUtil;
+import service.CategoryService;
+import serviceImpl.CategoryServiceImpl;
 import jakarta.servlet.annotation.MultipartConfig;
 import jakarta.servlet.http.Part;
 import model.Book;
-import com.example.bookstore.repositoryImpl.BookRepositoryImpl;
-import com.example.bookstore.service.BookService;
-import com.example.bookstore.serviceImpl.BookServiceImpl;
+import service.BookService;
+import serviceImpl.BookServiceImpl;
 import jakarta.servlet.ServletConfig;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
